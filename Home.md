@@ -1,0 +1,1 @@
+This filter is designed to work only with the Gapfill question type. It allows the creation of plain text files outside Moodle which can then be imported to create questions in moodle. This is based on the concepts in the Moodle Gift format type https://docs.moodle.org/en/GIFT_format
