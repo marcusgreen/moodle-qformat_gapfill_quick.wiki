@@ -12,6 +12,8 @@ It will create a question a question with two gaps and the words cat and mat as 
 To add some distractors change the file to contain 
 The [cat] sat on the [mat] ~[hat,fat,bat,rug] 
 
+The example file shows how the various types of feedback can be added and options set such as case sensitivity.
+
 Each new question is indicated by putting in a blank line. By default the name will be the start of the question text. To give a specific name to a question such as Q1 use the following notation 
 
 ::Q1::[cat] sat on the [mat] ~[hat,fat,bat,rug]
