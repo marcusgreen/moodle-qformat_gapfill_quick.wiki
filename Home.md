@@ -1,6 +1,6 @@
 This Moodle import filter is designed to work only with the Gapfill question type.
 https://docs.moodle.org/29/en/Gapfill_question_type.
-It allows the creation of plain text files outside Moodle which can then be imported to create questions in moodle. This is based on the concepts in the Moodle Gift format type https://docs.moodle.org/en/GIFT_format. 
+It allows the creation of plain text files outside Moodle which can then be imported via Question Bank/Import. This is based on the concepts in the Moodle Gift format type https://docs.moodle.org/en/GIFT_format. 
 
 The benefit of this type of filter is that it allows the creation of large numbers of questions with slight variations with the "click wait" cycle inherent in creating via the Moodle interface.
 
