@@ -8,3 +8,6 @@ It will create a question a question with two gaps and the words cat and mat as 
 To add some distractors change the file to contain 
 The [cat] sat on the [mat] ~[hat,fat,bat,rug] 
 
+Each new question is indicated by putting in a blank line
+
+
